@@ -16,12 +16,12 @@
         "TEAM_ABBREVIATION": "DEN",
         "GP": 0,
         "W": 8,
-        "L": 2,
+        "L": 3,
         "T": 0,
-        "WIN_PCT": 0.8,
+        "WIN_PCT": 0.72727275,
         "HOME": "5-0",
-        "ROAD": "3-2",
-        "STREAK": "W6"
+        "ROAD": "3-3",
+        "STREAK": "L1"
     },
     {
         "TEAM_NAME": "Kansas City Chiefs",
@@ -60,6 +60,18 @@
         "STREAK": "L1"
     },
     {
+        "TEAM_NAME": "Pittsburgh Steelers",
+        "TEAM_ABBREVIATION": "PIT",
+        "GP": 0,
+        "W": 7,
+        "L": 4,
+        "T": 0,
+        "WIN_PCT": 0.6363636,
+        "HOME": "5-0",
+        "ROAD": "2-4",
+        "STREAK": "W1"
+    },
+    {
         "TEAM_NAME": "Cleveland Browns",
         "TEAM_ABBREVIATION": "CLE",
         "GP": 0,
@@ -70,18 +82,6 @@
         "HOME": "4-0",
         "ROAD": "2-4",
         "STREAK": "W1"
-    },
-    {
-        "TEAM_NAME": "Pittsburgh Steelers",
-        "TEAM_ABBREVIATION": "PIT",
-        "GP": 0,
-        "W": 6,
-        "L": 4,
-        "T": 0,
-        "WIN_PCT": 0.6,
-        "HOME": "4-0",
-        "ROAD": "2-4",
-        "STREAK": "L2"
     },
     {
         "TEAM_NAME": "New England Patriots",
