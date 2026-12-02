@@ -264,6 +264,18 @@
         "STREAK": "W5"
     },
     {
+        "TEAM_NAME": "Carolina Panthers",
+        "TEAM_ABBREVIATION": "CAR",
+        "GP": 0,
+        "W": 6,
+        "L": 5,
+        "T": 0,
+        "WIN_PCT": 0.54545456,
+        "HOME": "2-3",
+        "ROAD": "4-2",
+        "STREAK": "W3"
+    },
+    {
         "TEAM_NAME": "Green Bay Packers",
         "TEAM_ABBREVIATION": "GB",
         "GP": 0,
@@ -286,18 +298,6 @@
         "HOME": "4-2",
         "ROAD": "2-3",
         "STREAK": "L1"
-    },
-    {
-        "TEAM_NAME": "Carolina Panthers",
-        "TEAM_ABBREVIATION": "CAR",
-        "GP": 0,
-        "W": 5,
-        "L": 5,
-        "T": 0,
-        "WIN_PCT": 0.5,
-        "HOME": "2-3",
-        "ROAD": "3-2",
-        "STREAK": "W2"
     },
     {
         "TEAM_NAME": "Washington Commanders",
@@ -340,12 +340,12 @@
         "TEAM_ABBREVIATION": "TB",
         "GP": 0,
         "W": 3,
-        "L": 7,
+        "L": 8,
         "T": 0,
-        "WIN_PCT": 0.3,
-        "HOME": "1-4",
+        "WIN_PCT": 0.27272728,
+        "HOME": "1-5",
         "ROAD": "2-3",
-        "STREAK": "L2"
+        "STREAK": "L3"
     },
     {
         "TEAM_NAME": "Atlanta Falcons",
