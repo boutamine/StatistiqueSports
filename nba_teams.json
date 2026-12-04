@@ -37,11 +37,11 @@
         "TEAM_ABBREVIATION": "WSH",
         "GP": 0,
         "W": 7,
-        "L": 14,
-        "WIN_PCT": 0.33333334,
+        "L": 15,
+        "WIN_PCT": 0.3181818,
         "HOME": "3-7",
-        "ROAD": "4-7",
-        "L10": "L3"
+        "ROAD": "4-8",
+        "L10": "L4"
     },
     {
         "TEAM_NAME": "Indiana Pacers",
@@ -70,22 +70,22 @@
         "TEAM_ABBREVIATION": "CHI",
         "GP": 0,
         "W": 8,
-        "L": 12,
-        "WIN_PCT": 0.4,
-        "HOME": "4-6",
+        "L": 13,
+        "WIN_PCT": 0.3809524,
+        "HOME": "4-7",
         "ROAD": "4-6",
-        "L10": "W4"
+        "L10": "L1"
     },
     {
         "TEAM_NAME": "Cleveland Cavaliers",
         "TEAM_ABBREVIATION": "CLE",
         "GP": 0,
-        "W": 9,
+        "W": 10,
         "L": 12,
-        "WIN_PCT": 0.42857143,
+        "WIN_PCT": 0.45454547,
         "HOME": "7-5",
-        "ROAD": "2-7",
-        "L10": "L4"
+        "ROAD": "3-7",
+        "L10": "W1"
     },
     {
         "TEAM_NAME": "Orlando Magic",
@@ -121,17 +121,6 @@
         "L10": "L2"
     },
     {
-        "TEAM_NAME": "Miami Heat",
-        "TEAM_ABBREVIATION": "MIA",
-        "GP": 0,
-        "W": 13,
-        "L": 7,
-        "WIN_PCT": 0.65,
-        "HOME": "7-3",
-        "ROAD": "6-4",
-        "L10": "W3"
-    },
-    {
         "TEAM_NAME": "Boston Celtics",
         "TEAM_ABBREVIATION": "BOS",
         "GP": 0,
@@ -141,6 +130,17 @@
         "HOME": "7-2",
         "ROAD": "7-6",
         "L10": "W2"
+    },
+    {
+        "TEAM_NAME": "Miami Heat",
+        "TEAM_ABBREVIATION": "MIA",
+        "GP": 0,
+        "W": 14,
+        "L": 7,
+        "WIN_PCT": 0.6666667,
+        "HOME": "8-3",
+        "ROAD": "6-4",
+        "L10": "W4"
     },
     {
         "TEAM_NAME": "Detroit Pistons",
@@ -180,11 +180,11 @@
         "TEAM_ABBREVIATION": "UTAH",
         "GP": 0,
         "W": 5,
-        "L": 17,
-        "WIN_PCT": 0.22727273,
+        "L": 18,
+        "WIN_PCT": 0.2173913,
         "HOME": "2-10",
-        "ROAD": "3-7",
-        "L10": "W2"
+        "ROAD": "3-8",
+        "L10": "L1"
     },
     {
         "TEAM_NAME": "LA Clippers",
@@ -264,17 +264,6 @@
         "L10": "L2"
     },
     {
-        "TEAM_NAME": "Portland Trail Blazers",
-        "TEAM_ABBREVIATION": "POR",
-        "GP": 0,
-        "W": 14,
-        "L": 7,
-        "WIN_PCT": 0.6666667,
-        "HOME": "6-3",
-        "ROAD": "8-4",
-        "L10": "L1"
-    },
-    {
         "TEAM_NAME": "Memphis Grizzlies",
         "TEAM_ABBREVIATION": "MEM",
         "GP": 0,
@@ -284,6 +273,17 @@
         "HOME": "5-5",
         "ROAD": "10-3",
         "L10": "L3"
+    },
+    {
+        "TEAM_NAME": "Portland Trail Blazers",
+        "TEAM_ABBREVIATION": "POR",
+        "GP": 0,
+        "W": 15,
+        "L": 7,
+        "WIN_PCT": 0.6818182,
+        "HOME": "7-3",
+        "ROAD": "8-4",
+        "L10": "W1"
     },
     {
         "TEAM_NAME": "Minnesota Timberwolves",
