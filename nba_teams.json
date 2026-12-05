@@ -113,12 +113,12 @@
         "TEAM_NAME": "Atlanta Hawks",
         "TEAM_ABBREVIATION": "ATL",
         "GP": 0,
-        "W": 13,
+        "W": 14,
         "L": 8,
-        "WIN_PCT": 0.61904764,
-        "HOME": "5-4",
+        "WIN_PCT": 0.6363636,
+        "HOME": "6-4",
         "ROAD": "8-4",
-        "L10": "L2"
+        "L10": "W1"
     },
     {
         "TEAM_NAME": "Boston Celtics",
@@ -158,11 +158,11 @@
         "TEAM_ABBREVIATION": "PHI",
         "GP": 0,
         "W": 18,
-        "L": 5,
-        "WIN_PCT": 0.7826087,
+        "L": 6,
+        "WIN_PCT": 0.75,
         "HOME": "10-3",
-        "ROAD": "8-2",
-        "L10": "W2"
+        "ROAD": "8-3",
+        "L10": "L1"
     },
     {
         "TEAM_NAME": "Sacramento Kings",
@@ -257,11 +257,11 @@
         "TEAM_ABBREVIATION": "DAL",
         "GP": 0,
         "W": 12,
-        "L": 9,
-        "WIN_PCT": 0.5714286,
-        "HOME": "7-4",
+        "L": 10,
+        "WIN_PCT": 0.54545456,
+        "HOME": "7-5",
         "ROAD": "5-5",
-        "L10": "L2"
+        "L10": "L3"
     },
     {
         "TEAM_NAME": "Memphis Grizzlies",
@@ -322,11 +322,11 @@
         "TEAM_NAME": "San Antonio Spurs",
         "TEAM_ABBREVIATION": "SA",
         "GP": 0,
-        "W": 18,
+        "W": 19,
         "L": 5,
-        "WIN_PCT": 0.7826087,
+        "WIN_PCT": 0.7916667,
         "HOME": "10-3",
-        "ROAD": "8-2",
-        "L10": "W1"
+        "ROAD": "9-2",
+        "L10": "W2"
     }
 ]
