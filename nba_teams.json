@@ -15,22 +15,22 @@
         "TEAM_ABBREVIATION": "CHA",
         "GP": 0,
         "W": 5,
-        "L": 15,
-        "WIN_PCT": 0.25,
+        "L": 16,
+        "WIN_PCT": 0.23809524,
         "HOME": "4-7",
-        "ROAD": "1-8",
-        "L10": "L1"
+        "ROAD": "1-9",
+        "L10": "L2"
     },
     {
         "TEAM_NAME": "Brooklyn Nets",
         "TEAM_ABBREVIATION": "BKN",
         "GP": 0,
-        "W": 6,
+        "W": 7,
         "L": 15,
-        "WIN_PCT": 0.2857143,
+        "WIN_PCT": 0.3181818,
         "HOME": "1-7",
-        "ROAD": "5-8",
-        "L10": "W1"
+        "ROAD": "6-8",
+        "L10": "W2"
     },
     {
         "TEAM_NAME": "Washington Wizards",
@@ -44,37 +44,37 @@
         "L10": "W1"
     },
     {
-        "TEAM_NAME": "Indiana Pacers",
-        "TEAM_ABBREVIATION": "IND",
+        "TEAM_NAME": "Chicago Bulls",
+        "TEAM_ABBREVIATION": "CHI",
         "GP": 0,
         "W": 8,
         "L": 14,
         "WIN_PCT": 0.36363637,
-        "HOME": "3-6",
+        "HOME": "4-8",
+        "ROAD": "4-6",
+        "L10": "L2"
+    },
+    {
+        "TEAM_NAME": "Indiana Pacers",
+        "TEAM_ABBREVIATION": "IND",
+        "GP": 0,
+        "W": 9,
+        "L": 14,
+        "WIN_PCT": 0.39130434,
+        "HOME": "4-6",
         "ROAD": "5-7",
-        "L10": "W2"
+        "L10": "W3"
     },
     {
         "TEAM_NAME": "Toronto Raptors",
         "TEAM_ABBREVIATION": "TOR",
         "GP": 0,
-        "W": 8,
+        "W": 9,
         "L": 13,
-        "WIN_PCT": 0.3809524,
-        "HOME": "4-7",
+        "WIN_PCT": 0.4090909,
+        "HOME": "5-7",
         "ROAD": "4-6",
-        "L10": "L2"
-    },
-    {
-        "TEAM_NAME": "Chicago Bulls",
-        "TEAM_ABBREVIATION": "CHI",
-        "GP": 0,
-        "W": 8,
-        "L": 13,
-        "WIN_PCT": 0.3809524,
-        "HOME": "4-7",
-        "ROAD": "4-6",
-        "L10": "L1"
+        "L10": "W1"
     },
     {
         "TEAM_NAME": "Cleveland Cavaliers",
@@ -110,15 +110,15 @@
         "L10": "L5"
     },
     {
-        "TEAM_NAME": "Atlanta Hawks",
-        "TEAM_ABBREVIATION": "ATL",
+        "TEAM_NAME": "Miami Heat",
+        "TEAM_ABBREVIATION": "MIA",
         "GP": 0,
         "W": 14,
         "L": 8,
         "WIN_PCT": 0.6363636,
-        "HOME": "6-4",
-        "ROAD": "8-4",
-        "L10": "W1"
+        "HOME": "8-3",
+        "ROAD": "6-5",
+        "L10": "L1"
     },
     {
         "TEAM_NAME": "Detroit Pistons",
@@ -132,15 +132,15 @@
         "L10": "L1"
     },
     {
-        "TEAM_NAME": "Miami Heat",
-        "TEAM_ABBREVIATION": "MIA",
+        "TEAM_NAME": "Atlanta Hawks",
+        "TEAM_ABBREVIATION": "ATL",
         "GP": 0,
         "W": 14,
-        "L": 7,
-        "WIN_PCT": 0.6666667,
-        "HOME": "8-3",
-        "ROAD": "6-4",
-        "L10": "W4"
+        "L": 8,
+        "WIN_PCT": 0.6363636,
+        "HOME": "6-4",
+        "ROAD": "8-4",
+        "L10": "W1"
     },
     {
         "TEAM_NAME": "Boston Celtics",
@@ -202,11 +202,11 @@
         "TEAM_ABBREVIATION": "NO",
         "GP": 0,
         "W": 7,
-        "L": 16,
-        "WIN_PCT": 0.3043478,
-        "HOME": "4-9",
+        "L": 17,
+        "WIN_PCT": 0.29166666,
+        "HOME": "4-10",
         "ROAD": "3-7",
-        "L10": "L1"
+        "L10": "L2"
     },
     {
         "TEAM_NAME": "Phoenix Suns",
@@ -231,17 +231,6 @@
         "L10": "L2"
     },
     {
-        "TEAM_NAME": "Golden State Warriors",
-        "TEAM_ABBREVIATION": "GS",
-        "GP": 0,
-        "W": 11,
-        "L": 10,
-        "WIN_PCT": 0.52380955,
-        "HOME": "9-2",
-        "ROAD": "2-8",
-        "L10": "L1"
-    },
-    {
         "TEAM_NAME": "Dallas Mavericks",
         "TEAM_ABBREVIATION": "DAL",
         "GP": 0,
@@ -251,6 +240,17 @@
         "HOME": "7-5",
         "ROAD": "5-5",
         "L10": "L3"
+    },
+    {
+        "TEAM_NAME": "Golden State Warriors",
+        "TEAM_ABBREVIATION": "GS",
+        "GP": 0,
+        "W": 12,
+        "L": 10,
+        "WIN_PCT": 0.54545456,
+        "HOME": "9-2",
+        "ROAD": "3-8",
+        "L10": "W1"
     },
     {
         "TEAM_NAME": "Denver Nuggets",
