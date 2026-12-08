@@ -192,6 +192,18 @@
         "STREAK": "L2"
     },
     {
+        "TEAM_NAME": "Arizona Cardinals",
+        "TEAM_ABBREVIATION": "ARI",
+        "GP": 0,
+        "W": 4,
+        "L": 9,
+        "T": 0,
+        "WIN_PCT": 0.30769232,
+        "HOME": "1-5",
+        "ROAD": "3-4",
+        "STREAK": "W1"
+    },
+    {
         "TEAM_NAME": "San Francisco 49ers",
         "TEAM_ABBREVIATION": "SF",
         "GP": 0,
@@ -252,18 +264,6 @@
         "STREAK": "L1"
     },
     {
-        "TEAM_NAME": "Los Angeles Rams",
-        "TEAM_ABBREVIATION": "LAR",
-        "GP": 0,
-        "W": 7,
-        "L": 5,
-        "T": 0,
-        "WIN_PCT": 0.5833333,
-        "HOME": "3-4",
-        "ROAD": "4-1",
-        "STREAK": "L1"
-    },
-    {
         "TEAM_NAME": "Green Bay Packers",
         "TEAM_ABBREVIATION": "GB",
         "GP": 0,
@@ -279,12 +279,24 @@
         "TEAM_NAME": "Seattle Seahawks",
         "TEAM_ABBREVIATION": "SEA",
         "GP": 0,
-        "W": 6,
+        "W": 7,
         "L": 5,
         "T": 0,
-        "WIN_PCT": 0.54545456,
-        "HOME": "4-2",
+        "WIN_PCT": 0.5833333,
+        "HOME": "5-2",
         "ROAD": "2-3",
+        "STREAK": "W1"
+    },
+    {
+        "TEAM_NAME": "Los Angeles Rams",
+        "TEAM_ABBREVIATION": "LAR",
+        "GP": 0,
+        "W": 7,
+        "L": 5,
+        "T": 0,
+        "WIN_PCT": 0.5833333,
+        "HOME": "3-4",
+        "ROAD": "4-1",
         "STREAK": "L1"
     },
     {
@@ -316,12 +328,12 @@
         "TEAM_ABBREVIATION": "DAL",
         "GP": 0,
         "W": 5,
-        "L": 7,
+        "L": 8,
         "T": 0,
-        "WIN_PCT": 0.41666666,
+        "WIN_PCT": 0.3846154,
         "HOME": "2-5",
-        "ROAD": "3-2",
-        "STREAK": "L1"
+        "ROAD": "3-3",
+        "STREAK": "L2"
     },
     {
         "TEAM_NAME": "Tampa Bay Buccaneers",
@@ -346,18 +358,6 @@
         "HOME": "2-4",
         "ROAD": "2-4",
         "STREAK": "L1"
-    },
-    {
-        "TEAM_NAME": "Arizona Cardinals",
-        "TEAM_ABBREVIATION": "ARI",
-        "GP": 0,
-        "W": 4,
-        "L": 9,
-        "T": 0,
-        "WIN_PCT": 0.30769232,
-        "HOME": "1-5",
-        "ROAD": "3-4",
-        "STREAK": "W1"
     },
     {
         "TEAM_NAME": "Atlanta Falcons",
