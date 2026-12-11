@@ -108,18 +108,6 @@
         "STREAK": "L1"
     },
     {
-        "TEAM_NAME": "New England Patriots",
-        "TEAM_ABBREVIATION": "NE",
-        "GP": 0,
-        "W": 7,
-        "L": 5,
-        "T": 0,
-        "WIN_PCT": 0.5833333,
-        "HOME": "4-1",
-        "ROAD": "3-4",
-        "STREAK": "W2"
-    },
-    {
         "TEAM_NAME": "Cleveland Browns",
         "TEAM_ABBREVIATION": "CLE",
         "GP": 0,
@@ -130,6 +118,18 @@
         "HOME": "5-1",
         "ROAD": "2-4",
         "STREAK": "W1"
+    },
+    {
+        "TEAM_NAME": "New England Patriots",
+        "TEAM_ABBREVIATION": "NE",
+        "GP": 0,
+        "W": 7,
+        "L": 6,
+        "T": 0,
+        "WIN_PCT": 0.53846157,
+        "HOME": "4-2",
+        "ROAD": "3-4",
+        "STREAK": "L1"
     },
     {
         "TEAM_NAME": "Houston Texans",
@@ -228,6 +228,18 @@
         "STREAK": "W7"
     },
     {
+        "TEAM_NAME": "Minnesota Vikings",
+        "TEAM_ABBREVIATION": "MIN",
+        "GP": 0,
+        "W": 10,
+        "L": 3,
+        "T": 0,
+        "WIN_PCT": 0.7692308,
+        "HOME": "5-1",
+        "ROAD": "5-2",
+        "STREAK": "W3"
+    },
+    {
         "TEAM_NAME": "Detroit Lions",
         "TEAM_ABBREVIATION": "DET",
         "GP": 0,
@@ -238,18 +250,6 @@
         "HOME": "6-1",
         "ROAD": "3-2",
         "STREAK": "W1"
-    },
-    {
-        "TEAM_NAME": "Minnesota Vikings",
-        "TEAM_ABBREVIATION": "MIN",
-        "GP": 0,
-        "W": 9,
-        "L": 3,
-        "T": 0,
-        "WIN_PCT": 0.75,
-        "HOME": "5-1",
-        "ROAD": "4-2",
-        "STREAK": "W2"
     },
     {
         "TEAM_NAME": "New York Giants",
