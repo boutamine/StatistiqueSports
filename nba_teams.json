@@ -44,6 +44,17 @@
         "L10": "W1"
     },
     {
+        "TEAM_NAME": "Cleveland Cavaliers",
+        "TEAM_ABBREVIATION": "CLE",
+        "GP": 0,
+        "W": 10,
+        "L": 16,
+        "WIN_PCT": 0.3846154,
+        "HOME": "7-8",
+        "ROAD": "3-8",
+        "L10": "L4"
+    },
+    {
         "TEAM_NAME": "Toronto Raptors",
         "TEAM_ABBREVIATION": "TOR",
         "GP": 0,
@@ -53,17 +64,6 @@
         "HOME": "5-7",
         "ROAD": "5-8",
         "L10": "L2"
-    },
-    {
-        "TEAM_NAME": "Cleveland Cavaliers",
-        "TEAM_ABBREVIATION": "CLE",
-        "GP": 0,
-        "W": 10,
-        "L": 15,
-        "WIN_PCT": 0.4,
-        "HOME": "7-7",
-        "ROAD": "3-8",
-        "L10": "L3"
     },
     {
         "TEAM_NAME": "Chicago Bulls",
@@ -231,17 +231,6 @@
         "L10": "W2"
     },
     {
-        "TEAM_NAME": "Denver Nuggets",
-        "TEAM_ABBREVIATION": "DEN",
-        "GP": 0,
-        "W": 13,
-        "L": 10,
-        "WIN_PCT": 0.5652174,
-        "HOME": "5-4",
-        "ROAD": "7-6",
-        "L10": "W1"
-    },
-    {
         "TEAM_NAME": "Golden State Warriors",
         "TEAM_ABBREVIATION": "GS",
         "GP": 0,
@@ -264,15 +253,26 @@
         "L10": "W2"
     },
     {
+        "TEAM_NAME": "Denver Nuggets",
+        "TEAM_ABBREVIATION": "DEN",
+        "GP": 0,
+        "W": 14,
+        "L": 10,
+        "WIN_PCT": 0.5833333,
+        "HOME": "5-4",
+        "ROAD": "8-6",
+        "L10": "W2"
+    },
+    {
         "TEAM_NAME": "Portland Trail Blazers",
         "TEAM_ABBREVIATION": "POR",
         "GP": 0,
         "W": 15,
-        "L": 10,
-        "WIN_PCT": 0.6,
-        "HOME": "7-5",
+        "L": 11,
+        "WIN_PCT": 0.5769231,
+        "HOME": "7-6",
         "ROAD": "8-5",
-        "L10": "L3"
+        "L10": "L4"
     },
     {
         "TEAM_NAME": "Memphis Grizzlies",
@@ -322,11 +322,11 @@
         "TEAM_NAME": "San Antonio Spurs",
         "TEAM_ABBREVIATION": "SA",
         "GP": 0,
-        "W": 21,
+        "W": 22,
         "L": 5,
-        "WIN_PCT": 0.8076923,
+        "WIN_PCT": 0.8148148,
         "HOME": "11-3",
-        "ROAD": "10-2",
-        "L10": "W4"
+        "ROAD": "11-2",
+        "L10": "W5"
     }
 ]
