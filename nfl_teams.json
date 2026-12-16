@@ -60,6 +60,18 @@
         "STREAK": "W2"
     },
     {
+        "TEAM_NAME": "Jacksonville Jaguars",
+        "TEAM_ABBREVIATION": "JAX",
+        "GP": 0,
+        "W": 9,
+        "L": 4,
+        "T": 0,
+        "WIN_PCT": 0.6923077,
+        "HOME": "6-1",
+        "ROAD": "3-3",
+        "STREAK": "W1"
+    },
+    {
         "TEAM_NAME": "Cincinnati Bengals",
         "TEAM_ABBREVIATION": "CIN",
         "GP": 0,
@@ -84,30 +96,6 @@
         "STREAK": "L1"
     },
     {
-        "TEAM_NAME": "Jacksonville Jaguars",
-        "TEAM_ABBREVIATION": "JAX",
-        "GP": 0,
-        "W": 8,
-        "L": 4,
-        "T": 0,
-        "WIN_PCT": 0.6666667,
-        "HOME": "5-1",
-        "ROAD": "3-3",
-        "STREAK": "L1"
-    },
-    {
-        "TEAM_NAME": "Pittsburgh Steelers",
-        "TEAM_ABBREVIATION": "PIT",
-        "GP": 0,
-        "W": 8,
-        "L": 4,
-        "T": 0,
-        "WIN_PCT": 0.6666667,
-        "HOME": "6-0",
-        "ROAD": "2-4",
-        "STREAK": "W2"
-    },
-    {
         "TEAM_NAME": "Cleveland Browns",
         "TEAM_ABBREVIATION": "CLE",
         "GP": 0,
@@ -118,6 +106,18 @@
         "HOME": "6-1",
         "ROAD": "2-4",
         "STREAK": "W2"
+    },
+    {
+        "TEAM_NAME": "Pittsburgh Steelers",
+        "TEAM_ABBREVIATION": "PIT",
+        "GP": 0,
+        "W": 8,
+        "L": 5,
+        "T": 0,
+        "WIN_PCT": 0.61538464,
+        "HOME": "6-0",
+        "ROAD": "2-5",
+        "STREAK": "L1"
     },
     {
         "TEAM_NAME": "New England Patriots",
