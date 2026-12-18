@@ -1,17 +1,5 @@
 [
     {
-        "TEAM_NAME": "Los Angeles Chargers",
-        "TEAM_ABBREVIATION": "LAC",
-        "GP": 0,
-        "W": 2,
-        "L": 11,
-        "T": 0,
-        "WIN_PCT": 0.15384616,
-        "HOME": "0-6",
-        "ROAD": "2-5",
-        "STREAK": "W1"
-    },
-    {
         "TEAM_NAME": "Tennessee Titans",
         "TEAM_ABBREVIATION": "TEN",
         "GP": 0,
@@ -21,6 +9,18 @@
         "WIN_PCT": 0.15384616,
         "HOME": "1-5",
         "ROAD": "1-6",
+        "STREAK": "L1"
+    },
+    {
+        "TEAM_NAME": "Los Angeles Chargers",
+        "TEAM_ABBREVIATION": "LAC",
+        "GP": 0,
+        "W": 2,
+        "L": 12,
+        "T": 0,
+        "WIN_PCT": 0.14285715,
+        "HOME": "0-7",
+        "ROAD": "2-5",
         "STREAK": "L1"
     },
     {
@@ -195,13 +195,13 @@
         "TEAM_NAME": "San Francisco 49ers",
         "TEAM_ABBREVIATION": "SF",
         "GP": 0,
-        "W": 12,
+        "W": 13,
         "L": 1,
         "T": 0,
-        "WIN_PCT": 0.9230769,
+        "WIN_PCT": 0.9285714,
         "HOME": "8-0",
-        "ROAD": "4-1",
-        "STREAK": "W6"
+        "ROAD": "5-1",
+        "STREAK": "W7"
     },
     {
         "TEAM_NAME": "Arizona Cardinals",
