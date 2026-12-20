@@ -1,5 +1,17 @@
 [
     {
+        "TEAM_NAME": "Buffalo Bills",
+        "TEAM_ABBREVIATION": "BUF",
+        "GP": 0,
+        "W": 12,
+        "L": 2,
+        "T": 0,
+        "WIN_PCT": 0.85714287,
+        "HOME": "6-1",
+        "ROAD": "6-1",
+        "STREAK": "W2"
+    },
+    {
         "TEAM_NAME": "Tennessee Titans",
         "TEAM_ABBREVIATION": "TEN",
         "GP": 0,
@@ -34,18 +46,6 @@
         "HOME": "0-6",
         "ROAD": "1-6",
         "STREAK": "L7"
-    },
-    {
-        "TEAM_NAME": "Buffalo Bills",
-        "TEAM_ABBREVIATION": "BUF",
-        "GP": 0,
-        "W": 11,
-        "L": 2,
-        "T": 0,
-        "WIN_PCT": 0.84615386,
-        "HOME": "5-1",
-        "ROAD": "6-1",
-        "STREAK": "W1"
     },
     {
         "TEAM_NAME": "Denver Broncos",
@@ -216,6 +216,18 @@
         "STREAK": "W1"
     },
     {
+        "TEAM_NAME": "Philadelphia Eagles",
+        "TEAM_ABBREVIATION": "PHI",
+        "GP": 0,
+        "W": 4,
+        "L": 10,
+        "T": 0,
+        "WIN_PCT": 0.2857143,
+        "HOME": "2-6",
+        "ROAD": "2-4",
+        "STREAK": "L3"
+    },
+    {
         "TEAM_NAME": "Atlanta Falcons",
         "TEAM_ABBREVIATION": "ATL",
         "GP": 0,
@@ -244,12 +256,12 @@
         "TEAM_ABBREVIATION": "CHI",
         "GP": 0,
         "W": 11,
-        "L": 2,
+        "L": 3,
         "T": 0,
-        "WIN_PCT": 0.84615386,
+        "WIN_PCT": 0.78571427,
         "HOME": "6-1",
-        "ROAD": "5-1",
-        "STREAK": "W8"
+        "ROAD": "5-2",
+        "STREAK": "L1"
     },
     {
         "TEAM_NAME": "Detroit Lions",
@@ -279,13 +291,13 @@
         "TEAM_NAME": "Seattle Seahawks",
         "TEAM_ABBREVIATION": "SEA",
         "GP": 0,
-        "W": 8,
+        "W": 9,
         "L": 5,
         "T": 0,
-        "WIN_PCT": 0.61538464,
+        "WIN_PCT": 0.64285713,
         "HOME": "6-2",
-        "ROAD": "2-3",
-        "STREAK": "W2"
+        "ROAD": "3-3",
+        "STREAK": "W3"
     },
     {
         "TEAM_NAME": "New York Giants",
@@ -369,18 +381,6 @@
         "WIN_PCT": 0.3846154,
         "HOME": "2-5",
         "ROAD": "3-3",
-        "STREAK": "L2"
-    },
-    {
-        "TEAM_NAME": "Philadelphia Eagles",
-        "TEAM_ABBREVIATION": "PHI",
-        "GP": 0,
-        "W": 4,
-        "L": 9,
-        "T": 0,
-        "WIN_PCT": 0.30769232,
-        "HOME": "2-5",
-        "ROAD": "2-4",
         "STREAK": "L2"
     }
 ]
