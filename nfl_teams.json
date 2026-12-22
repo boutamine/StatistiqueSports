@@ -24,6 +24,42 @@
         "STREAK": "W2"
     },
     {
+        "TEAM_NAME": "Houston Texans",
+        "TEAM_ABBREVIATION": "HOU",
+        "GP": 0,
+        "W": 5,
+        "L": 9,
+        "T": 0,
+        "WIN_PCT": 0.35714287,
+        "HOME": "2-5",
+        "ROAD": "3-4",
+        "STREAK": "L3"
+    },
+    {
+        "TEAM_NAME": "Las Vegas Raiders",
+        "TEAM_ABBREVIATION": "LV",
+        "GP": 0,
+        "W": 5,
+        "L": 9,
+        "T": 0,
+        "WIN_PCT": 0.35714287,
+        "HOME": "1-6",
+        "ROAD": "4-3",
+        "STREAK": "L2"
+    },
+    {
+        "TEAM_NAME": "New York Jets",
+        "TEAM_ABBREVIATION": "NYJ",
+        "GP": 0,
+        "W": 5,
+        "L": 9,
+        "T": 0,
+        "WIN_PCT": 0.35714287,
+        "HOME": "1-5",
+        "ROAD": "4-4",
+        "STREAK": "W1"
+    },
+    {
         "TEAM_NAME": "Baltimore Ravens",
         "TEAM_ABBREVIATION": "BAL",
         "GP": 0,
@@ -96,18 +132,6 @@
         "STREAK": "W3"
     },
     {
-        "TEAM_NAME": "Kansas City Chiefs",
-        "TEAM_ABBREVIATION": "KC",
-        "GP": 0,
-        "W": 9,
-        "L": 4,
-        "T": 0,
-        "WIN_PCT": 0.6923077,
-        "HOME": "5-0",
-        "ROAD": "4-4",
-        "STREAK": "L1"
-    },
-    {
         "TEAM_NAME": "Cincinnati Bengals",
         "TEAM_ABBREVIATION": "CIN",
         "GP": 0,
@@ -118,6 +142,18 @@
         "HOME": "5-1",
         "ROAD": "4-4",
         "STREAK": "L1"
+    },
+    {
+        "TEAM_NAME": "Kansas City Chiefs",
+        "TEAM_ABBREVIATION": "KC",
+        "GP": 0,
+        "W": 9,
+        "L": 5,
+        "T": 0,
+        "WIN_PCT": 0.64285713,
+        "HOME": "5-1",
+        "ROAD": "4-4",
+        "STREAK": "L2"
     },
     {
         "TEAM_NAME": "Pittsburgh Steelers",
@@ -132,6 +168,18 @@
         "STREAK": "-"
     },
     {
+        "TEAM_NAME": "New England Patriots",
+        "TEAM_ABBREVIATION": "NE",
+        "GP": 0,
+        "W": 8,
+        "L": 6,
+        "T": 0,
+        "WIN_PCT": 0.5714286,
+        "HOME": "4-2",
+        "ROAD": "4-4",
+        "STREAK": "W1"
+    },
+    {
         "TEAM_NAME": "Cleveland Browns",
         "TEAM_ABBREVIATION": "CLE",
         "GP": 0,
@@ -142,54 +190,6 @@
         "HOME": "6-1",
         "ROAD": "2-5",
         "STREAK": "L1"
-    },
-    {
-        "TEAM_NAME": "New England Patriots",
-        "TEAM_ABBREVIATION": "NE",
-        "GP": 0,
-        "W": 7,
-        "L": 6,
-        "T": 0,
-        "WIN_PCT": 0.53846157,
-        "HOME": "4-2",
-        "ROAD": "3-4",
-        "STREAK": "L1"
-    },
-    {
-        "TEAM_NAME": "Houston Texans",
-        "TEAM_ABBREVIATION": "HOU",
-        "GP": 0,
-        "W": 5,
-        "L": 9,
-        "T": 0,
-        "WIN_PCT": 0.35714287,
-        "HOME": "2-5",
-        "ROAD": "3-4",
-        "STREAK": "L3"
-    },
-    {
-        "TEAM_NAME": "Las Vegas Raiders",
-        "TEAM_ABBREVIATION": "LV",
-        "GP": 0,
-        "W": 5,
-        "L": 9,
-        "T": 0,
-        "WIN_PCT": 0.35714287,
-        "HOME": "1-6",
-        "ROAD": "4-3",
-        "STREAK": "L2"
-    },
-    {
-        "TEAM_NAME": "New York Jets",
-        "TEAM_ABBREVIATION": "NYJ",
-        "GP": 0,
-        "W": 5,
-        "L": 9,
-        "T": 0,
-        "WIN_PCT": 0.35714287,
-        "HOME": "1-5",
-        "ROAD": "4-4",
-        "STREAK": "W1"
     },
     {
         "TEAM_NAME": "San Francisco 49ers",
