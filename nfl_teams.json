@@ -27,13 +27,13 @@
         "TEAM_NAME": "Houston Texans",
         "TEAM_ABBREVIATION": "HOU",
         "GP": 0,
-        "W": 5,
+        "W": 6,
         "L": 9,
         "T": 0,
-        "WIN_PCT": 0.35714287,
+        "WIN_PCT": 0.4,
         "HOME": "2-5",
-        "ROAD": "3-4",
-        "STREAK": "L3"
+        "ROAD": "4-4",
+        "STREAK": "W1"
     },
     {
         "TEAM_NAME": "Las Vegas Raiders",
@@ -280,12 +280,12 @@
         "TEAM_ABBREVIATION": "PHI",
         "GP": 0,
         "W": 4,
-        "L": 10,
+        "L": 11,
         "T": 0,
-        "WIN_PCT": 0.2857143,
-        "HOME": "2-6",
+        "WIN_PCT": 0.26666668,
+        "HOME": "2-7",
         "ROAD": "2-4",
-        "STREAK": "L3"
+        "STREAK": "L4"
     },
     {
         "TEAM_NAME": "Chicago Bears",
