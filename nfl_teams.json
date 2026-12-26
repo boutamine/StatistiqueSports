@@ -3,13 +3,13 @@
         "TEAM_NAME": "Buffalo Bills",
         "TEAM_ABBREVIATION": "BUF",
         "GP": 0,
-        "W": 12,
+        "W": 13,
         "L": 2,
         "T": 0,
-        "WIN_PCT": 0.85714287,
+        "WIN_PCT": 0.8666667,
         "HOME": "6-1",
-        "ROAD": "6-1",
-        "STREAK": "W2"
+        "ROAD": "7-1",
+        "STREAK": "W3"
     },
     {
         "TEAM_NAME": "Jacksonville Jaguars",
@@ -124,12 +124,12 @@
         "TEAM_ABBREVIATION": "DEN",
         "GP": 0,
         "W": 11,
-        "L": 3,
+        "L": 4,
         "T": 0,
-        "WIN_PCT": 0.78571427,
-        "HOME": "6-0",
+        "WIN_PCT": 0.73333335,
+        "HOME": "6-1",
         "ROAD": "5-3",
-        "STREAK": "W3"
+        "STREAK": "L1"
     },
     {
         "TEAM_NAME": "Cincinnati Bengals",
@@ -216,6 +216,30 @@
         "STREAK": "W2"
     },
     {
+        "TEAM_NAME": "Chicago Bears",
+        "TEAM_ABBREVIATION": "CHI",
+        "GP": 0,
+        "W": 12,
+        "L": 3,
+        "T": 0,
+        "WIN_PCT": 0.8,
+        "HOME": "7-1",
+        "ROAD": "5-2",
+        "STREAK": "W1"
+    },
+    {
+        "TEAM_NAME": "Detroit Lions",
+        "TEAM_ABBREVIATION": "DET",
+        "GP": 0,
+        "W": 11,
+        "L": 3,
+        "T": 0,
+        "WIN_PCT": 0.78571427,
+        "HOME": "7-1",
+        "ROAD": "4-2",
+        "STREAK": "W3"
+    },
+    {
         "TEAM_NAME": "Tampa Bay Buccaneers",
         "TEAM_ABBREVIATION": "TB",
         "GP": 0,
@@ -288,30 +312,6 @@
         "STREAK": "L4"
     },
     {
-        "TEAM_NAME": "Chicago Bears",
-        "TEAM_ABBREVIATION": "CHI",
-        "GP": 0,
-        "W": 11,
-        "L": 3,
-        "T": 0,
-        "WIN_PCT": 0.78571427,
-        "HOME": "6-1",
-        "ROAD": "5-2",
-        "STREAK": "L1"
-    },
-    {
-        "TEAM_NAME": "Detroit Lions",
-        "TEAM_ABBREVIATION": "DET",
-        "GP": 0,
-        "W": 11,
-        "L": 3,
-        "T": 0,
-        "WIN_PCT": 0.78571427,
-        "HOME": "7-1",
-        "ROAD": "4-2",
-        "STREAK": "W3"
-    },
-    {
         "TEAM_NAME": "Minnesota Vikings",
         "TEAM_ABBREVIATION": "MIN",
         "GP": 0,
@@ -327,13 +327,13 @@
         "TEAM_NAME": "Seattle Seahawks",
         "TEAM_ABBREVIATION": "SEA",
         "GP": 0,
-        "W": 9,
+        "W": 10,
         "L": 5,
         "T": 0,
-        "WIN_PCT": 0.64285713,
-        "HOME": "6-2",
+        "WIN_PCT": 0.6666667,
+        "HOME": "7-2",
         "ROAD": "3-3",
-        "STREAK": "W3"
+        "STREAK": "W4"
     },
     {
         "TEAM_NAME": "New York Giants",
@@ -352,24 +352,24 @@
         "TEAM_ABBREVIATION": "LAR",
         "GP": 0,
         "W": 8,
-        "L": 6,
+        "L": 7,
         "T": 0,
-        "WIN_PCT": 0.5714286,
+        "WIN_PCT": 0.53333336,
         "HOME": "4-4",
-        "ROAD": "4-2",
-        "STREAK": "W1"
+        "ROAD": "4-3",
+        "STREAK": "L1"
     },
     {
         "TEAM_NAME": "Green Bay Packers",
         "TEAM_ABBREVIATION": "GB",
         "GP": 0,
         "W": 8,
-        "L": 6,
+        "L": 7,
         "T": 0,
-        "WIN_PCT": 0.5714286,
+        "WIN_PCT": 0.53333336,
         "HOME": "4-3",
-        "ROAD": "4-3",
-        "STREAK": "W1"
+        "ROAD": "4-4",
+        "STREAK": "L1"
     },
     {
         "TEAM_NAME": "Washington Commanders",
