@@ -76,12 +76,12 @@
         "TEAM_ABBREVIATION": "IND",
         "GP": 0,
         "W": 4,
-        "L": 10,
+        "L": 11,
         "T": 0,
-        "WIN_PCT": 0.2857143,
-        "HOME": "2-4",
+        "WIN_PCT": 0.26666668,
+        "HOME": "2-5",
         "ROAD": "2-6",
-        "STREAK": "L1"
+        "STREAK": "L2"
     },
     {
         "TEAM_NAME": "Tennessee Titans",
@@ -135,13 +135,13 @@
         "TEAM_NAME": "Cincinnati Bengals",
         "TEAM_ABBREVIATION": "CIN",
         "GP": 0,
-        "W": 9,
+        "W": 10,
         "L": 5,
         "T": 0,
-        "WIN_PCT": 0.64285713,
+        "WIN_PCT": 0.6666667,
         "HOME": "5-1",
-        "ROAD": "4-4",
-        "STREAK": "L1"
+        "ROAD": "5-4",
+        "STREAK": "W1"
     },
     {
         "TEAM_NAME": "Kansas City Chiefs",
@@ -316,12 +316,12 @@
         "TEAM_ABBREVIATION": "MIN",
         "GP": 0,
         "W": 10,
-        "L": 4,
+        "L": 5,
         "T": 0,
-        "WIN_PCT": 0.71428573,
-        "HOME": "5-2",
+        "WIN_PCT": 0.6666667,
+        "HOME": "5-3",
         "ROAD": "5-2",
-        "STREAK": "L1"
+        "STREAK": "L2"
     },
     {
         "TEAM_NAME": "Seattle Seahawks",
@@ -375,12 +375,12 @@
         "TEAM_NAME": "Washington Commanders",
         "TEAM_ABBREVIATION": "WSH",
         "GP": 0,
-        "W": 6,
+        "W": 7,
         "L": 7,
         "T": 1,
-        "WIN_PCT": 0.4642857,
+        "WIN_PCT": 0.5,
         "HOME": "4-3-1",
-        "ROAD": "2-4",
-        "STREAK": "L1"
+        "ROAD": "3-4",
+        "STREAK": "W1"
     }
 ]
