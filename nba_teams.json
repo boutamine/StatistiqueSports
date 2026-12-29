@@ -36,12 +36,12 @@
         "TEAM_NAME": "Toronto Raptors",
         "TEAM_ABBREVIATION": "TOR",
         "GP": 0,
-        "W": 12,
+        "W": 13,
         "L": 19,
-        "WIN_PCT": 0.38709676,
-        "HOME": "7-8",
+        "WIN_PCT": 0.40625,
+        "HOME": "8-8",
         "ROAD": "5-11",
-        "L10": "L3"
+        "L10": "W1"
     },
     {
         "TEAM_NAME": "Chicago Bulls",
@@ -81,11 +81,11 @@
         "TEAM_ABBREVIATION": "CLE",
         "GP": 0,
         "W": 15,
-        "L": 17,
-        "WIN_PCT": 0.46875,
+        "L": 18,
+        "WIN_PCT": 0.45454547,
         "HOME": "10-8",
-        "ROAD": "5-9",
-        "L10": "W4"
+        "ROAD": "5-10",
+        "L10": "L1"
     },
     {
         "TEAM_NAME": "New York Knicks",
@@ -157,12 +157,12 @@
         "TEAM_NAME": "Boston Celtics",
         "TEAM_ABBREVIATION": "BOS",
         "GP": 0,
-        "W": 23,
+        "W": 24,
         "L": 8,
-        "WIN_PCT": 0.7419355,
-        "HOME": "13-2",
+        "WIN_PCT": 0.75,
+        "HOME": "14-2",
         "ROAD": "10-6",
-        "L10": "W11"
+        "L10": "W12"
     },
     {
         "TEAM_NAME": "Sacramento Kings",
@@ -191,11 +191,11 @@
         "TEAM_ABBREVIATION": "NO",
         "GP": 0,
         "W": 8,
-        "L": 25,
-        "WIN_PCT": 0.24242425,
+        "L": 26,
+        "WIN_PCT": 0.23529412,
         "HOME": "4-15",
-        "ROAD": "4-10",
-        "L10": "L7"
+        "ROAD": "4-11",
+        "L10": "L8"
     },
     {
         "TEAM_NAME": "Utah Jazz",
@@ -209,25 +209,25 @@
         "L10": "W1"
     },
     {
-        "TEAM_NAME": "Phoenix Suns",
-        "TEAM_ABBREVIATION": "PHX",
-        "GP": 0,
-        "W": 15,
-        "L": 16,
-        "WIN_PCT": 0.48387095,
-        "HOME": "7-9",
-        "ROAD": "8-7",
-        "L10": "L2"
-    },
-    {
         "TEAM_NAME": "Golden State Warriors",
         "TEAM_ABBREVIATION": "GS",
         "GP": 0,
         "W": 16,
+        "L": 17,
+        "WIN_PCT": 0.4848485,
+        "HOME": "11-4",
+        "ROAD": "5-13",
+        "L10": "L1"
+    },
+    {
+        "TEAM_NAME": "Phoenix Suns",
+        "TEAM_ABBREVIATION": "PHX",
+        "GP": 0,
+        "W": 16,
         "L": 16,
         "WIN_PCT": 0.5,
-        "HOME": "11-4",
-        "ROAD": "5-12",
+        "HOME": "8-9",
+        "ROAD": "8-7",
         "L10": "W1"
     },
     {
@@ -257,11 +257,11 @@
         "TEAM_ABBREVIATION": "DEN",
         "GP": 0,
         "W": 18,
-        "L": 12,
-        "WIN_PCT": 0.6,
-        "HOME": "6-6",
+        "L": 13,
+        "WIN_PCT": 0.58064514,
+        "HOME": "6-7",
         "ROAD": "11-6",
-        "L10": "W4"
+        "L10": "L1"
     },
     {
         "TEAM_NAME": "Dallas Mavericks",
@@ -278,12 +278,12 @@
         "TEAM_NAME": "Minnesota Timberwolves",
         "TEAM_ABBREVIATION": "MIN",
         "GP": 0,
-        "W": 21,
+        "W": 22,
         "L": 12,
-        "WIN_PCT": 0.6363636,
+        "WIN_PCT": 0.64705884,
         "HOME": "10-8",
-        "ROAD": "11-4",
-        "L10": "L2"
+        "ROAD": "12-4",
+        "L10": "W1"
     },
     {
         "TEAM_NAME": "Memphis Grizzlies",
