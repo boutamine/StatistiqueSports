@@ -231,13 +231,13 @@
         "TEAM_NAME": "Detroit Lions",
         "TEAM_ABBREVIATION": "DET",
         "GP": 0,
-        "W": 11,
+        "W": 12,
         "L": 3,
         "T": 0,
-        "WIN_PCT": 0.78571427,
-        "HOME": "7-1",
+        "WIN_PCT": 0.8,
+        "HOME": "8-1",
         "ROAD": "4-2",
-        "STREAK": "W3"
+        "STREAK": "W4"
     },
     {
         "TEAM_NAME": "Tampa Bay Buccaneers",
@@ -340,12 +340,12 @@
         "TEAM_ABBREVIATION": "NYG",
         "GP": 0,
         "W": 8,
-        "L": 5,
+        "L": 6,
         "T": 1,
-        "WIN_PCT": 0.60714287,
+        "WIN_PCT": 0.56666666,
         "HOME": "5-3",
-        "ROAD": "3-2-1",
-        "STREAK": "W1"
+        "ROAD": "3-3-1",
+        "STREAK": "L1"
     },
     {
         "TEAM_NAME": "Los Angeles Rams",
