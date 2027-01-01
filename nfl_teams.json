@@ -24,6 +24,18 @@
         "STREAK": "W3"
     },
     {
+        "TEAM_NAME": "Cincinnati Bengals",
+        "TEAM_ABBREVIATION": "CIN",
+        "GP": 0,
+        "W": 11,
+        "L": 5,
+        "T": 0,
+        "WIN_PCT": 0.6875,
+        "HOME": "6-1",
+        "ROAD": "5-4",
+        "STREAK": "W2"
+    },
+    {
         "TEAM_NAME": "Denver Broncos",
         "TEAM_ABBREVIATION": "DEN",
         "GP": 0,
@@ -76,12 +88,12 @@
         "TEAM_ABBREVIATION": "BAL",
         "GP": 0,
         "W": 5,
-        "L": 9,
+        "L": 10,
         "T": 1,
-        "WIN_PCT": 0.36666667,
+        "WIN_PCT": 0.34375,
         "HOME": "2-5",
-        "ROAD": "3-4-1",
-        "STREAK": "W1"
+        "ROAD": "3-5-1",
+        "STREAK": "L1"
     },
     {
         "TEAM_NAME": "Indianapolis Colts",
@@ -130,18 +142,6 @@
         "HOME": "0-7",
         "ROAD": "1-7",
         "STREAK": "L9"
-    },
-    {
-        "TEAM_NAME": "Cincinnati Bengals",
-        "TEAM_ABBREVIATION": "CIN",
-        "GP": 0,
-        "W": 10,
-        "L": 5,
-        "T": 0,
-        "WIN_PCT": 0.6666667,
-        "HOME": "5-1",
-        "ROAD": "5-4",
-        "STREAK": "W1"
     },
     {
         "TEAM_NAME": "Kansas City Chiefs",
